@@ -1,0 +1,4545 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "EL1-006",
+      "category": "인사·기본 의사소통",
+      "roman": "seluna",
+      "pronunciation": "셀루나",
+      "pos": "명사",
+      "meaning": "안부, 평안",
+      "note": "sel ‘중심, 빛’ + una ‘상태’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-016",
+      "category": "인사·기본 의사소통",
+      "roman": "turena",
+      "pronunciation": "투레나",
+      "pos": "표현",
+      "meaning": "알겠습니다",
+      "note": "tur ‘깨달음’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-017",
+      "category": "인사·기본 의사소통",
+      "roman": "beturena",
+      "pronunciation": "베투레나",
+      "pos": "표현",
+      "meaning": "모르겠습니다",
+      "note": "be- 부정 + turena ‘알겠습니다’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-022",
+      "category": "인칭대명사·지시어",
+      "roman": "miora",
+      "pronunciation": "미오라",
+      "pos": "대명사",
+      "meaning": "우리",
+      "note": null,
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-042",
+      "category": "기본 동사",
+      "roman": "dovira",
+      "pronunciation": "도비라",
+      "pos": "동사",
+      "meaning": "오다",
+      "note": "dovi ‘다가옴’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-047",
+      "category": "기본 동사",
+      "roman": "yelunira",
+      "pronunciation": "옐루니라",
+      "pos": "동사",
+      "meaning": "쓰다",
+      "note": null,
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-048",
+      "category": "기본 동사",
+      "roman": "melara",
+      "pronunciation": "멜라라",
+      "pos": "동사",
+      "meaning": "먹다",
+      "note": "mel ‘섭취’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-052",
+      "category": "기본 동사",
+      "roman": "taruna",
+      "pronunciation": "타루나",
+      "pos": "동사",
+      "meaning": "앉다",
+      "note": "taru ‘자리 잡음’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-053",
+      "category": "기본 동사",
+      "roman": "garura",
+      "pronunciation": "가루라",
+      "pos": "동사",
+      "meaning": "서다",
+      "note": "gar ‘곧음’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-054",
+      "category": "기본 동사",
+      "roman": "basura",
+      "pronunciation": "바수라",
+      "pos": "동사",
+      "meaning": "걷다",
+      "note": "bas ‘발걸음’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-055",
+      "category": "기본 동사",
+      "roman": "yurara",
+      "pronunciation": "유라라",
+      "pos": "동사",
+      "meaning": "뛰다",
+      "note": "yu ‘활기’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-056",
+      "category": "기본 동사",
+      "roman": "danara",
+      "pronunciation": "다나라",
+      "pos": "동사",
+      "meaning": "주다",
+      "note": "dan ‘건넴’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-057",
+      "category": "기본 동사",
+      "roman": "gomena",
+      "pronunciation": "고메나",
+      "pos": "동사",
+      "meaning": "받다",
+      "note": "gome ‘손에 들어옴’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-058",
+      "category": "기본 동사",
+      "roman": "bazena",
+      "pronunciation": "바제나",
+      "pos": "동사",
+      "meaning": "사다",
+      "note": "baz ‘교환’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-059",
+      "category": "기본 동사",
+      "roman": "venura",
+      "pronunciation": "베누라",
+      "pos": "동사",
+      "meaning": "팔다",
+      "note": "venu ‘내놓음’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-062",
+      "category": "기본 동사",
+      "roman": "gomara",
+      "pronunciation": "고마라",
+      "pos": "동사",
+      "meaning": "닫다",
+      "note": "gom ‘맞물림’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-064",
+      "category": "기본 동사",
+      "roman": "vasina",
+      "pronunciation": "바시나",
+      "pos": "동사",
+      "meaning": "잃다",
+      "note": "vas ‘사라짐’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-067",
+      "category": "기본 동사",
+      "roman": "hasura",
+      "pronunciation": "하수라",
+      "pos": "동사",
+      "meaning": "사랑하다",
+      "note": "has ‘마음, 손길’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-068",
+      "category": "기본 동사",
+      "roman": "veluna",
+      "pronunciation": "벨루나",
+      "pos": "동사",
+      "meaning": "원하다",
+      "note": "velu ‘마음의 방향’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-069",
+      "category": "기본 동사",
+      "roman": "sarina",
+      "pronunciation": "사리나",
+      "pos": "동사",
+      "meaning": "필요하다",
+      "note": "sari ‘부족함, 필요’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-070",
+      "category": "기본 동사",
+      "roman": "turnara",
+      "pronunciation": "투르나라",
+      "pos": "동사",
+      "meaning": "알다",
+      "note": "tur ‘깨달음’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-071",
+      "category": "기본 형용사",
+      "roman": "domana",
+      "pronunciation": "도마나",
+      "pos": "형용사",
+      "meaning": "큰",
+      "note": "dom ‘덩어리, 산’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-072",
+      "category": "기본 형용사",
+      "roman": "pina",
+      "pronunciation": "피나",
+      "pos": "형용사",
+      "meaning": "작은",
+      "note": "pi ‘작은 씨앗’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-075",
+      "category": "기본 형용사",
+      "roman": "vanina",
+      "pronunciation": "바니나",
+      "pos": "형용사",
+      "meaning": "빠른",
+      "note": "van ‘바람, 이동’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-076",
+      "category": "기본 형용사",
+      "roman": "torena",
+      "pronunciation": "토레나",
+      "pos": "형용사",
+      "meaning": "느린",
+      "note": "tor ‘시간, 기다림’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-077",
+      "category": "기본 형용사",
+      "roman": "soluna",
+      "pronunciation": "솔루나",
+      "pos": "형용사",
+      "meaning": "뜨거운",
+      "note": "sol ‘해’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-078",
+      "category": "기본 형용사",
+      "roman": "suvina",
+      "pronunciation": "수비나",
+      "pos": "형용사",
+      "meaning": "차가운",
+      "note": "su ‘물’ + vi ‘얼음’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-080",
+      "category": "기본 형용사",
+      "roman": "norena",
+      "pronunciation": "노레나",
+      "pos": "형용사",
+      "meaning": "어두운",
+      "note": null,
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-081",
+      "category": "기본 형용사",
+      "roman": "seliana",
+      "pronunciation": "셀리아나",
+      "pos": "형용사",
+      "meaning": "아름다운",
+      "note": "sel ‘빛, 중심’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-083",
+      "category": "기본 형용사",
+      "roman": "vasara",
+      "pronunciation": "바사라",
+      "pos": "형용사",
+      "meaning": "약한",
+      "note": "vas ‘약해짐’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-084",
+      "category": "기본 형용사",
+      "roman": "lurena",
+      "pronunciation": "루레나",
+      "pos": "형용사",
+      "meaning": "쉬운",
+      "note": "lu ‘풀림’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-085",
+      "category": "기본 형용사",
+      "roman": "dorina",
+      "pronunciation": "도리나",
+      "pos": "형용사",
+      "meaning": "어려운",
+      "note": "dor ‘무게, 막힘’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-087",
+      "category": "숫자·수량",
+      "roman": "ta",
+      "pronunciation": "타",
+      "pos": "수사",
+      "meaning": "1",
+      "note": "기본수",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-090",
+      "category": "숫자·수량",
+      "roman": "kat",
+      "pronunciation": "카트",
+      "pos": "수사",
+      "meaning": "4",
+      "note": "기본수",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-092",
+      "category": "숫자·수량",
+      "roman": "sov",
+      "pronunciation": "소브",
+      "pos": "수사",
+      "meaning": "6",
+      "note": "기본수",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-099",
+      "category": "숫자·수량",
+      "roman": "tani",
+      "pronunciation": "타니",
+      "pos": "서수",
+      "meaning": "첫째",
+      "note": "ta ‘1’ + 서수 접미사 -ni",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL2-001",
+      "category": "인사·기본 의사소통",
+      "roman": "mirisera",
+      "pronunciation": "미리세라",
+      "pos": "표현",
+      "meaning": "처음 뵙겠습니다",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-002",
+      "category": "인사·기본 의사소통",
+      "roman": "aserina",
+      "pronunciation": "아세리나",
+      "pos": "표현",
+      "meaning": "잘 부탁드립니다",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-003",
+      "category": "인사·기본 의사소통",
+      "roman": "somisera",
+      "pronunciation": "소미세라",
+      "pos": "표현",
+      "meaning": "실례합니다",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-004",
+      "category": "인사·기본 의사소통",
+      "roman": "selunasa",
+      "pronunciation": "셀루나사",
+      "pos": "표현",
+      "meaning": "괜찮으세요?",
+      "note": "seluna ‘안부, 평안’ + 의문 -sa",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-005",
+      "category": "인사·기본 의사소통",
+      "roman": "karisera",
+      "pronunciation": "카리세라",
+      "pos": "표현",
+      "meaning": "수고하셨습니다",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-006",
+      "category": "인사·기본 의사소통",
+      "roman": "melasera",
+      "pronunciation": "멜라세라",
+      "pos": "표현",
+      "meaning": "맛있게 드세요",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-007",
+      "category": "인사·기본 의사소통",
+      "roman": "melina",
+      "pronunciation": "멜리나",
+      "pos": "표현",
+      "meaning": "잘 먹겠습니다",
+      "note": "mel ‘섭취’ + -ina",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-008",
+      "category": "인사·기본 의사소통",
+      "roman": "melige",
+      "pronunciation": "멜리게",
+      "pos": "표현",
+      "meaning": "잘 먹었습니다",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-009",
+      "category": "인사·기본 의사소통",
+      "roman": "lumisera",
+      "pronunciation": "루미세라",
+      "pos": "표현",
+      "meaning": "안녕히 주무세요",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-010",
+      "category": "인사·기본 의사소통",
+      "roman": "arimira",
+      "pronunciation": "아리미라",
+      "pos": "표현",
+      "meaning": "환영합니다",
+      "note": "ari ‘돌아옴, 맞이함’ + mir ‘만남’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-011",
+      "category": "감정·심리",
+      "roman": "yuara",
+      "pronunciation": "유아라",
+      "pos": "명사",
+      "meaning": "기쁨",
+      "note": "yu ‘기쁨’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-012",
+      "category": "감정·심리",
+      "roman": "seyura",
+      "pronunciation": "세유라",
+      "pos": "명사",
+      "meaning": "행복",
+      "note": "se ‘마음’ + yu ‘기쁨’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-013",
+      "category": "감정·심리",
+      "roman": "varua",
+      "pronunciation": "바루아",
+      "pos": "명사",
+      "meaning": "슬픔",
+      "note": "var ‘가라앉음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-014",
+      "category": "감정·심리",
+      "roman": "karua",
+      "pronunciation": "카루아",
+      "pos": "명사",
+      "meaning": "분노",
+      "note": "kar ‘힘, 열’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-015",
+      "category": "감정·심리",
+      "roman": "domura",
+      "pronunciation": "도무라",
+      "pos": "명사",
+      "meaning": "두려움",
+      "note": "dom ‘덩어리, 압박’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-016",
+      "category": "감정·심리",
+      "roman": "ayura",
+      "pronunciation": "아유라",
+      "pos": "명사",
+      "meaning": "놀람",
+      "note": "a ‘갑작스러움’ + yu ‘기쁨’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-017",
+      "category": "감정·심리",
+      "roman": "somia",
+      "pronunciation": "소미아",
+      "pos": "명사",
+      "meaning": "부끄러움",
+      "note": "som ‘자신을 낮추다’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-018",
+      "category": "감정·심리",
+      "roman": "doria",
+      "pronunciation": "도리아",
+      "pos": "명사",
+      "meaning": "자랑스러움",
+      "note": "dor ‘무게, 가치’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-019",
+      "category": "감정·심리",
+      "roman": "noria",
+      "pronunciation": "노리아",
+      "pos": "명사",
+      "meaning": "외로움",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-020",
+      "category": "감정·심리",
+      "roman": "lumia",
+      "pronunciation": "루미아",
+      "pos": "명사",
+      "meaning": "그리움",
+      "note": "lum ‘달빛, 꿈’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-021",
+      "category": "감정·심리",
+      "roman": "hasua",
+      "pronunciation": "하수아",
+      "pos": "명사",
+      "meaning": "애정",
+      "note": "has ‘마음, 손길’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-022",
+      "category": "감정·심리",
+      "roman": "behasua",
+      "pronunciation": "베하수아",
+      "pos": "명사",
+      "meaning": "미움",
+      "note": "be- 부정 + hasua ‘애정’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-023",
+      "category": "감정·심리",
+      "roman": "basea",
+      "pronunciation": "바세아",
+      "pos": "명사",
+      "meaning": "질투",
+      "note": "bas ‘발걸음, 뒤처짐’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-024",
+      "category": "감정·심리",
+      "roman": "torua",
+      "pronunciation": "토루아",
+      "pos": "명사",
+      "meaning": "불안",
+      "note": "tor ‘기다림, 시간’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-025",
+      "category": "감정·심리",
+      "roman": "selua",
+      "pronunciation": "셀루아",
+      "pos": "명사",
+      "meaning": "안심",
+      "note": "sel ‘중심, 빛’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-026",
+      "category": "감정·심리",
+      "roman": "riaua",
+      "pronunciation": "리아우아",
+      "pos": "명사",
+      "meaning": "만족",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-027",
+      "category": "감정·심리",
+      "roman": "dorua",
+      "pronunciation": "도루아",
+      "pos": "명사",
+      "meaning": "실망",
+      "note": "dor ‘무게, 가라앉음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-028",
+      "category": "감정·심리",
+      "roman": "solua",
+      "pronunciation": "솔루아",
+      "pos": "명사",
+      "meaning": "희망",
+      "note": "sol ‘해, 빛’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-029",
+      "category": "감정·심리",
+      "roman": "besolua",
+      "pronunciation": "베솔루아",
+      "pos": "명사",
+      "meaning": "절망",
+      "note": "be- 부정 + solua ‘희망’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-030",
+      "category": "감정·심리",
+      "roman": "garua",
+      "pronunciation": "가루아",
+      "pos": "명사",
+      "meaning": "용기",
+      "note": "gar ‘곧음, 버팀’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-031",
+      "category": "감정·심리",
+      "roman": "somua",
+      "pronunciation": "소무아",
+      "pos": "명사",
+      "meaning": "죄책감",
+      "note": "som ‘자신을 낮추다’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-032",
+      "category": "감정·심리",
+      "roman": "sarana",
+      "pronunciation": "사라나",
+      "pos": "명사",
+      "meaning": "감사하는 마음",
+      "note": "sara ‘받음, 고마움’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-033",
+      "category": "감정·심리",
+      "roman": "hasea",
+      "pronunciation": "하세아",
+      "pos": "명사",
+      "meaning": "동정",
+      "note": "has ‘마음, 손길’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-034",
+      "category": "감정·심리",
+      "roman": "seria",
+      "pronunciation": "세리아",
+      "pos": "명사",
+      "meaning": "존경",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-035",
+      "category": "감정·심리",
+      "roman": "beseria",
+      "pronunciation": "베세리아",
+      "pos": "명사",
+      "meaning": "경멸",
+      "note": "be- 부정 + seria ‘존경’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-036",
+      "category": "감정·심리",
+      "roman": "terua",
+      "pronunciation": "테루아",
+      "pos": "명사",
+      "meaning": "호기심",
+      "note": "ter ‘탐색, 의문’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-037",
+      "category": "감정·심리",
+      "roman": "gomua",
+      "pronunciation": "고무아",
+      "pos": "명사",
+      "meaning": "지루함",
+      "note": "gom ‘맞물림, 정체’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-038",
+      "category": "감정·심리",
+      "roman": "varuna",
+      "pronunciation": "바루나",
+      "pos": "명사",
+      "meaning": "편안함",
+      "note": "var ‘가라앉음, 쉼’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-039",
+      "category": "감정·심리",
+      "roman": "domia",
+      "pronunciation": "도미아",
+      "pos": "명사",
+      "meaning": "답답함",
+      "note": "dom ‘덩어리, 압박’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-040",
+      "category": "감정·심리",
+      "roman": "yumia",
+      "pronunciation": "유미아",
+      "pos": "명사",
+      "meaning": "설렘",
+      "note": "yu ‘기쁨’ + mi ‘작은 떨림’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-041",
+      "category": "감정·심리",
+      "roman": "harua",
+      "pronunciation": "하루아",
+      "pos": "명사",
+      "meaning": "감동",
+      "note": "har ‘울림’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-042",
+      "category": "감정·심리",
+      "roman": "gerua",
+      "pronunciation": "게루아",
+      "pos": "명사",
+      "meaning": "후회",
+      "note": "ger ‘지난, 먼’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-043",
+      "category": "감정·심리",
+      "roman": "toria",
+      "pronunciation": "토리아",
+      "pos": "명사",
+      "meaning": "걱정",
+      "note": "tor ‘기다림, 시간’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-044",
+      "category": "감정·심리",
+      "roman": "gasea",
+      "pronunciation": "가세아",
+      "pos": "명사",
+      "meaning": "자신감",
+      "note": "ga ‘버팀’ + se ‘마음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-045",
+      "category": "감정·심리",
+      "roman": "somea",
+      "pronunciation": "소메아",
+      "pos": "명사",
+      "meaning": "수치심",
+      "note": "som ‘자신을 낮추다’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-046",
+      "category": "감정·심리",
+      "roman": "selmina",
+      "pronunciation": "셀미나",
+      "pos": "명사",
+      "meaning": "평온",
+      "note": "sel ‘중심, 빛’ + mina ‘고요함’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-047",
+      "category": "감정·심리",
+      "roman": "yurua",
+      "pronunciation": "유루아",
+      "pos": "명사",
+      "meaning": "흥분",
+      "note": "yu ‘기쁨, 활기’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-048",
+      "category": "감정·심리",
+      "roman": "morea",
+      "pronunciation": "모레아",
+      "pos": "명사",
+      "meaning": "우울",
+      "note": "mor ‘그림자’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-049",
+      "category": "감정·심리",
+      "roman": "hamia",
+      "pronunciation": "하미아",
+      "pos": "명사",
+      "meaning": "애틋함",
+      "note": "ha ‘마음’ + mi ‘작은 떨림’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-050",
+      "category": "감정·심리",
+      "roman": "soruna",
+      "pronunciation": "소루나",
+      "pos": "명사",
+      "meaning": "용서하는 마음",
+      "note": "soru ‘풀어 줌’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-051",
+      "category": "가족·인간관계",
+      "roman": "moria",
+      "pronunciation": "모리아",
+      "pos": "명사",
+      "meaning": "부모",
+      "note": "mor ‘뿌리, 그림자’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-052",
+      "category": "가족·인간관계",
+      "roman": "aina",
+      "pronunciation": "아이나",
+      "pos": "명사",
+      "meaning": "자녀",
+      "note": "ai ‘존재’ + -na 관계",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-053",
+      "category": "가족·인간관계",
+      "roman": "noa",
+      "pronunciation": "노아",
+      "pos": "명사",
+      "meaning": "아들",
+      "note": "no ‘이어짐’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-054",
+      "category": "가족·인간관계",
+      "roman": "riel",
+      "pronunciation": "리엘",
+      "pos": "명사",
+      "meaning": "딸",
+      "note": "ri ‘빛, 선택’ + el ‘지혜’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-055",
+      "category": "가족·인간관계",
+      "roman": "garon",
+      "pronunciation": "가론",
+      "pos": "명사",
+      "meaning": "형, 오빠",
+      "note": "gar ‘곧음, 앞섬’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-056",
+      "category": "가족·인간관계",
+      "roman": "garia",
+      "pronunciation": "가리아",
+      "pos": "명사",
+      "meaning": "누나, 언니",
+      "note": "gar ‘곧음, 앞섬’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-057",
+      "category": "가족·인간관계",
+      "roman": "seron",
+      "pronunciation": "세론",
+      "pos": "명사",
+      "meaning": "동생",
+      "note": "se ‘뒤, 마음’ + ron ‘이어짐’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-058",
+      "category": "가족·인간관계",
+      "roman": "senoa",
+      "pronunciation": "세노아",
+      "pos": "명사",
+      "meaning": "남동생",
+      "note": "se ‘뒤’ + noa ‘아들’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-059",
+      "category": "가족·인간관계",
+      "roman": "serina",
+      "pronunciation": "세리나",
+      "pos": "명사",
+      "meaning": "여동생",
+      "note": "se ‘뒤’ + rina ‘작은 존재’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-060",
+      "category": "가족·인간관계",
+      "roman": "haron",
+      "pronunciation": "하론",
+      "pos": "명사",
+      "meaning": "남편",
+      "note": "ha ‘마음’ + ron ‘이어짐’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-061",
+      "category": "가족·인간관계",
+      "roman": "haria",
+      "pronunciation": "하리아",
+      "pos": "명사",
+      "meaning": "아내",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-062",
+      "category": "가족·인간관계",
+      "roman": "harona",
+      "pronunciation": "하로나",
+      "pos": "명사",
+      "meaning": "배우자",
+      "note": "ha ‘마음’ + rona ‘함께 이어짐’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-063",
+      "category": "가족·인간관계",
+      "roman": "geron",
+      "pronunciation": "게론",
+      "pos": "명사",
+      "meaning": "할아버지",
+      "note": "ger ‘먼, 지난’ + ron ‘이어짐’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-064",
+      "category": "가족·인간관계",
+      "roman": "gemora",
+      "pronunciation": "게모라",
+      "pos": "명사",
+      "meaning": "할머니",
+      "note": "ge ‘먼 세대’ + mora ‘뿌리’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-065",
+      "category": "가족·인간관계",
+      "roman": "gemoria",
+      "pronunciation": "게모리아",
+      "pos": "명사",
+      "meaning": "조부모",
+      "note": "ge ‘먼 세대’ + moria ‘부모’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-066",
+      "category": "가족·인간관계",
+      "roman": "noara",
+      "pronunciation": "노아라",
+      "pos": "명사",
+      "meaning": "손자",
+      "note": "noa ‘아들’ + -ra 이어짐",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-067",
+      "category": "가족·인간관계",
+      "roman": "riara",
+      "pronunciation": "리아라",
+      "pos": "명사",
+      "meaning": "손녀",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-068",
+      "category": "가족·인간관계",
+      "roman": "aron",
+      "pronunciation": "아론",
+      "pos": "명사",
+      "meaning": "삼촌, 외삼촌",
+      "note": "a ‘존재’ + ron ‘이어짐’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-069",
+      "category": "가족·인간관계",
+      "roman": "arora",
+      "pronunciation": "아로라",
+      "pos": "명사",
+      "meaning": "고모, 이모",
+      "note": "a ‘존재’ + rora ‘곁의 이어짐’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-070",
+      "category": "가족·인간관계",
+      "roman": "gamina",
+      "pronunciation": "가미나",
+      "pos": "명사",
+      "meaning": "사촌",
+      "note": "ga ‘곁’ + mina ‘작은 이어짐’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-071",
+      "category": "가족·인간관계",
+      "roman": "segamina",
+      "pronunciation": "세가미나",
+      "pos": "명사",
+      "meaning": "조카",
+      "note": "se ‘뒤 세대’ + gamina ‘사촌’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-072",
+      "category": "가족·인간관계",
+      "roman": "ariana",
+      "pronunciation": "아리아나",
+      "pos": "명사",
+      "meaning": "가족",
+      "note": "ari ‘돌아옴, 모임’ + -ana",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-073",
+      "category": "가족·인간관계",
+      "roman": "geriana",
+      "pronunciation": "게리아나",
+      "pos": "명사",
+      "meaning": "친척",
+      "note": "ger ‘먼, 지난’ + -iana",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-074",
+      "category": "가족·인간관계",
+      "roman": "mirana",
+      "pronunciation": "미라나",
+      "pos": "명사",
+      "meaning": "친구",
+      "note": "mir ‘만남, 시선’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-075",
+      "category": "가족·인간관계",
+      "roman": "nariana",
+      "pronunciation": "나리아나",
+      "pos": "명사",
+      "meaning": "이웃",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-076",
+      "category": "가족·인간관계",
+      "roman": "hasurana",
+      "pronunciation": "하수라나",
+      "pos": "명사",
+      "meaning": "연인",
+      "note": "hasura ‘사랑하다’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-077",
+      "category": "가족·인간관계",
+      "roman": "haserana",
+      "pronunciation": "하세라나",
+      "pos": "명사",
+      "meaning": "약혼자",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-078",
+      "category": "가족·인간관계",
+      "roman": "geaira",
+      "pronunciation": "게아이라",
+      "pos": "명사",
+      "meaning": "조상",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-079",
+      "category": "가족·인간관계",
+      "roman": "seaira",
+      "pronunciation": "세아이라",
+      "pos": "명사",
+      "meaning": "후손",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-080",
+      "category": "가족·인간관계",
+      "roman": "arinara",
+      "pronunciation": "아린아라",
+      "pos": "명사",
+      "meaning": "가문",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-081",
+      "category": "음식·식사",
+      "roman": "melia",
+      "pronunciation": "멜리아",
+      "pos": "명사",
+      "meaning": "음식",
+      "note": "mel ‘섭취’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-082",
+      "category": "음식·식사",
+      "roman": "domina",
+      "pronunciation": "도미나",
+      "pos": "명사",
+      "meaning": "곡물, 밥",
+      "note": "dom ‘덩어리, 알곡’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-083",
+      "category": "음식·식사",
+      "roman": "karia",
+      "pronunciation": "카리아",
+      "pos": "명사",
+      "meaning": "빵",
+      "note": "kar ‘손, 만들다’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-084",
+      "category": "음식·식사",
+      "roman": "suria",
+      "pronunciation": "수리아",
+      "pos": "명사",
+      "meaning": "수프",
+      "note": "su ‘물’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-085",
+      "category": "음식·식사",
+      "roman": "garuna",
+      "pronunciation": "가루나",
+      "pos": "명사",
+      "meaning": "고기",
+      "note": "gar ‘힘, 근육’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-086",
+      "category": "음식·식사",
+      "roman": "sumina",
+      "pronunciation": "수미나",
+      "pos": "명사",
+      "meaning": "생선",
+      "note": "su ‘물’ + mina ‘작은 존재’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-087",
+      "category": "음식·식사",
+      "roman": "narina",
+      "pronunciation": "나리나",
+      "pos": "명사",
+      "meaning": "채소",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-088",
+      "category": "음식·식사",
+      "roman": "solina",
+      "pronunciation": "솔리나",
+      "pos": "명사",
+      "meaning": "과일",
+      "note": "sol ‘해, 익음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-089",
+      "category": "음식·식사",
+      "roman": "sua",
+      "pronunciation": "수아",
+      "pos": "명사",
+      "meaning": "물",
+      "note": "su ‘물’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-090",
+      "category": "음식·식사",
+      "roman": "semia",
+      "pronunciation": "세미아",
+      "pos": "명사",
+      "meaning": "우유",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-091",
+      "category": "음식·식사",
+      "roman": "rusia",
+      "pronunciation": "루시아",
+      "pos": "명사",
+      "meaning": "차",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-092",
+      "category": "음식·식사",
+      "roman": "yuruna",
+      "pronunciation": "유루나",
+      "pos": "명사",
+      "meaning": "술",
+      "note": "yu ‘기쁨, 활기’ + runa ‘흐름’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-093",
+      "category": "음식·식사",
+      "roman": "baria",
+      "pronunciation": "바리아",
+      "pos": "명사",
+      "meaning": "소금",
+      "note": "bar ‘바다, 결정’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-094",
+      "category": "음식·식사",
+      "roman": "semira",
+      "pronunciation": "세미라",
+      "pos": "명사",
+      "meaning": "꿀",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-095",
+      "category": "음식·식사",
+      "roman": "yurina",
+      "pronunciation": "유리나",
+      "pos": "명사",
+      "meaning": "과자",
+      "note": "yu ‘기쁨’ + rina ‘작은 것’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-096",
+      "category": "음식·식사",
+      "roman": "solmelia",
+      "pronunciation": "솔멜리아",
+      "pos": "명사",
+      "meaning": "아침식사",
+      "note": "sol ‘아침’ + melia ‘음식’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-097",
+      "category": "음식·식사",
+      "roman": "desmelia",
+      "pronunciation": "데스멜리아",
+      "pos": "명사",
+      "meaning": "점심",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL2-098",
+      "category": "음식·식사",
+      "roman": "vesmelia",
+      "pronunciation": "베스멜리아",
+      "pos": "명사",
+      "meaning": "저녁식사",
+      "note": "ves ‘저녁’ + melia ‘음식’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-099",
+      "category": "음식·식사",
+      "roman": "mimelia",
+      "pronunciation": "미멜리아",
+      "pos": "명사",
+      "meaning": "간식",
+      "note": "mi ‘작은’ + melia ‘음식’",
+      "status": "승인"
+    },
+    {
+      "id": "EL2-100",
+      "category": "음식·식사",
+      "roman": "meliana",
+      "pronunciation": "멜리아나",
+      "pos": "명사",
+      "meaning": "맛",
+      "note": "melia ‘음식’ + -ana 성질",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-001",
+      "category": "음식·식사",
+      "roman": "meldomina",
+      "pronunciation": "멜도미나",
+      "pos": "명사",
+      "meaning": "조리된 밥",
+      "note": "mel ‘섭취’ + domina ‘곡물, 밥’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-002",
+      "category": "음식·식사",
+      "roman": "gasuria",
+      "pronunciation": "가수리아",
+      "pos": "명사",
+      "meaning": "찌개",
+      "note": "ga ‘끓음’ + suria ‘수프’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-003",
+      "category": "음식·식사",
+      "roman": "solgaruna",
+      "pronunciation": "솔가루나",
+      "pos": "명사",
+      "meaning": "구이",
+      "note": "sol ‘해, 열’ + garuna ‘고기’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-004",
+      "category": "음식·식사",
+      "roman": "karuna",
+      "pronunciation": "카루나",
+      "pos": "명사",
+      "meaning": "튀김",
+      "note": "kar ‘손, 열’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-005",
+      "category": "음식·식사",
+      "roman": "narimia",
+      "pronunciation": "나리미아",
+      "pos": "명사",
+      "meaning": "생채소 요리",
+      "note": "narina ‘채소’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-006",
+      "category": "음식·식사",
+      "roman": "banarina",
+      "pronunciation": "바나리나",
+      "pos": "명사",
+      "meaning": "절인 채소",
+      "note": "bar ‘소금’ + narina ‘채소’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-007",
+      "category": "음식·식사",
+      "roman": "ariel",
+      "pronunciation": "아리엘",
+      "pos": "명사",
+      "meaning": "달걀",
+      "note": "ari ‘품음’ + el ‘지혜’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-008",
+      "category": "음식·식사",
+      "roman": "semiana",
+      "pronunciation": "세미아나",
+      "pos": "명사",
+      "meaning": "치즈",
+      "note": "semia ‘우유’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-009",
+      "category": "음식·식사",
+      "roman": "semiruna",
+      "pronunciation": "세미루나",
+      "pos": "명사",
+      "meaning": "버터",
+      "note": "semia ‘우유’ + runa ‘흐름’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-010",
+      "category": "음식·식사",
+      "roman": "barumia",
+      "pronunciation": "바루미아",
+      "pos": "명사",
+      "meaning": "기름",
+      "note": "bar ‘바다, 윤기’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-011",
+      "category": "음식·식사",
+      "roman": "basuria",
+      "pronunciation": "바수리아",
+      "pos": "명사",
+      "meaning": "소스",
+      "note": "bar ‘소금’ + suria ‘수프’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-012",
+      "category": "음식·식사",
+      "roman": "kaseria",
+      "pronunciation": "카세리아",
+      "pos": "명사",
+      "meaning": "향신료",
+      "note": "kar ‘열’ + seria ‘향’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-013",
+      "category": "음식·식사",
+      "roman": "yumira",
+      "pronunciation": "유미라",
+      "pos": "명사",
+      "meaning": "단맛",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-014",
+      "category": "음식·식사",
+      "roman": "bariana",
+      "pronunciation": "바리아나",
+      "pos": "명사",
+      "meaning": "짠맛",
+      "note": "baria ‘소금’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-015",
+      "category": "음식·식사",
+      "roman": "sesuria",
+      "pronunciation": "세수리아",
+      "pos": "명사",
+      "meaning": "신맛",
+      "note": "se ‘날카로움’ + suria ‘수프’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-016",
+      "category": "음식·식사",
+      "roman": "moriana",
+      "pronunciation": "모리아나",
+      "pos": "명사",
+      "meaning": "쓴맛",
+      "note": "mor ‘그림자, 짙음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-017",
+      "category": "음식·식사",
+      "roman": "karuana",
+      "pronunciation": "카루아나",
+      "pos": "명사",
+      "meaning": "매운맛",
+      "note": "karua ‘분노, 열’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-018",
+      "category": "음식·식사",
+      "roman": "melkarina",
+      "pronunciation": "멜카리나",
+      "pos": "명사",
+      "meaning": "요리",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-019",
+      "category": "음식·식사",
+      "roman": "melkariana",
+      "pronunciation": "멜카리아나",
+      "pos": "명사",
+      "meaning": "요리사",
+      "note": "melkarina ‘요리’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-020",
+      "category": "음식·식사",
+      "roman": "melmeria",
+      "pronunciation": "멜메리아",
+      "pos": "명사",
+      "meaning": "식당",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-021",
+      "category": "신체·건강",
+      "roman": "doron",
+      "pronunciation": "도론",
+      "pos": "명사",
+      "meaning": "머리",
+      "note": "dor ‘무게, 중심’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-022",
+      "category": "신체·건강",
+      "roman": "mirina",
+      "pronunciation": "미리나",
+      "pos": "명사",
+      "meaning": "얼굴",
+      "note": "mir ‘만남, 시선’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-023",
+      "category": "신체·건강",
+      "roman": "solmira",
+      "pronunciation": "솔미라",
+      "pos": "명사",
+      "meaning": "눈",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-024",
+      "category": "신체·건강",
+      "roman": "seruel",
+      "pronunciation": "세루엘",
+      "pos": "명사",
+      "meaning": "귀",
+      "note": "seru ‘듣는 결’ + el ‘지혜’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-025",
+      "category": "신체·건강",
+      "roman": "narua",
+      "pronunciation": "나루아",
+      "pos": "명사",
+      "meaning": "코",
+      "note": "naru ‘숨결의 길’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-026",
+      "category": "신체·건강",
+      "roman": "renaria",
+      "pronunciation": "레나리아",
+      "pos": "명사",
+      "meaning": "입",
+      "note": "ren ‘말’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-027",
+      "category": "신체·건강",
+      "roman": "sekaria",
+      "pronunciation": "세카리아",
+      "pos": "명사",
+      "meaning": "이",
+      "note": "se ‘단단함’ + kar ‘힘’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-028",
+      "category": "신체·건강",
+      "roman": "rerina",
+      "pronunciation": "레리나",
+      "pos": "명사",
+      "meaning": "혀",
+      "note": "re ‘맛과 말’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-029",
+      "category": "신체·건강",
+      "roman": "garonia",
+      "pronunciation": "가로니아",
+      "pos": "명사",
+      "meaning": "목",
+      "note": "gar ‘곧음’ + onia ‘이어짐’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-030",
+      "category": "신체·건강",
+      "roman": "garona",
+      "pronunciation": "가로나",
+      "pos": "명사",
+      "meaning": "어깨",
+      "note": "gar ‘곧음, 버팀’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-031",
+      "category": "신체·건강",
+      "roman": "haruna",
+      "pronunciation": "하루나",
+      "pos": "명사",
+      "meaning": "팔",
+      "note": "ha ‘마음, 손길’ + runa ‘흐름’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-032",
+      "category": "신체·건강",
+      "roman": "hasara",
+      "pronunciation": "하사라",
+      "pos": "명사",
+      "meaning": "손",
+      "note": "has ‘마음, 손길’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-033",
+      "category": "신체·건강",
+      "roman": "hasamina",
+      "pronunciation": "하사미나",
+      "pos": "명사",
+      "meaning": "손가락",
+      "note": "hasara ‘손’ + mina ‘작은 것’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-034",
+      "category": "신체·건강",
+      "roman": "haseana",
+      "pronunciation": "하세아나",
+      "pos": "명사",
+      "meaning": "가슴",
+      "note": "has ‘마음’ + eana ‘자리’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-035",
+      "category": "신체·건강",
+      "roman": "domiana",
+      "pronunciation": "도미아나",
+      "pos": "명사",
+      "meaning": "배",
+      "note": "dom ‘덩어리’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-036",
+      "category": "신체·건강",
+      "roman": "gerona",
+      "pronunciation": "게로나",
+      "pos": "명사",
+      "meaning": "등",
+      "note": "ger ‘뒤, 먼’ + rona ‘이어짐’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-037",
+      "category": "신체·건강",
+      "roman": "gaserona",
+      "pronunciation": "가세로나",
+      "pos": "명사",
+      "meaning": "허리",
+      "note": "ga ‘버팀’ + serona ‘중심’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-038",
+      "category": "신체·건강",
+      "roman": "basurona",
+      "pronunciation": "바수로나",
+      "pos": "명사",
+      "meaning": "다리",
+      "note": "basura ‘걷다’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-039",
+      "category": "신체·건강",
+      "roman": "basora",
+      "pronunciation": "바소라",
+      "pos": "명사",
+      "meaning": "발",
+      "note": "bas ‘발걸음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-040",
+      "category": "신체·건강",
+      "roman": "basomina",
+      "pronunciation": "바소미나",
+      "pos": "명사",
+      "meaning": "발가락",
+      "note": "basora ‘발’ + mina ‘작은 것’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-041",
+      "category": "신체·건강",
+      "roman": "semina",
+      "pronunciation": "세미나",
+      "pos": "명사",
+      "meaning": "피부",
+      "note": "se ‘부드러움’ + mina ‘얇은 결’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-042",
+      "category": "신체·건강",
+      "roman": "lumiana",
+      "pronunciation": "루미아나",
+      "pos": "명사",
+      "meaning": "머리카락",
+      "note": "lum ‘달빛’ + iana ‘흐르는 결’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-043",
+      "category": "신체·건강",
+      "roman": "garomina",
+      "pronunciation": "가로미나",
+      "pos": "명사",
+      "meaning": "뼈",
+      "note": "gar ‘곧음, 버팀’ + mina ‘단단한 결’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-044",
+      "category": "신체·건강",
+      "roman": "surua",
+      "pronunciation": "수루아",
+      "pos": "명사",
+      "meaning": "피",
+      "note": "su ‘물, 흐름’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-045",
+      "category": "신체·건강",
+      "roman": "haserona",
+      "pronunciation": "하세로나",
+      "pos": "명사",
+      "meaning": "심장",
+      "note": "has ‘마음’ + serona ‘중심’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-046",
+      "category": "신체·건강",
+      "roman": "suriana",
+      "pronunciation": "수리아나",
+      "pos": "명사",
+      "meaning": "숨",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-047",
+      "category": "신체·건강",
+      "roman": "renariana",
+      "pronunciation": "레나리아나",
+      "pos": "명사",
+      "meaning": "목소리",
+      "note": "renaria ‘입’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-048",
+      "category": "신체·건강",
+      "roman": "seluana",
+      "pronunciation": "셀루아나",
+      "pos": "명사",
+      "meaning": "건강",
+      "note": "selua ‘안심’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-049",
+      "category": "신체·건강",
+      "roman": "moruana",
+      "pronunciation": "모루아나",
+      "pos": "명사",
+      "meaning": "병",
+      "note": "mor ‘그림자’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-050",
+      "category": "신체·건강",
+      "roman": "doriana",
+      "pronunciation": "도리아나",
+      "pos": "명사",
+      "meaning": "통증",
+      "note": "dor ‘무게, 압박’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-051",
+      "category": "신체·건강",
+      "roman": "soluana",
+      "pronunciation": "솔루아나",
+      "pos": "명사",
+      "meaning": "열",
+      "note": "sol ‘해, 열’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-052",
+      "category": "신체·건강",
+      "roman": "suviana",
+      "pronunciation": "수비아나",
+      "pos": "명사",
+      "meaning": "감기",
+      "note": "suvi ‘차가움’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-053",
+      "category": "신체·건강",
+      "roman": "baseana",
+      "pronunciation": "바세아나",
+      "pos": "명사",
+      "meaning": "상처",
+      "note": "bas ‘갈라짐’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-054",
+      "category": "신체·건강",
+      "roman": "serumina",
+      "pronunciation": "세루미나",
+      "pos": "명사",
+      "meaning": "약",
+      "note": "seru ‘낫게 함’ + mina ‘작은 것’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-055",
+      "category": "신체·건강",
+      "roman": "serumiana",
+      "pronunciation": "세루미아나",
+      "pos": "명사",
+      "meaning": "치료자, 의사",
+      "note": "serumina ‘약’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-056",
+      "category": "일상생활·생활용품",
+      "roman": "adora",
+      "pronunciation": "아도라",
+      "pos": "명사",
+      "meaning": "문",
+      "note": "a ‘열림’ + dora ‘닫힘’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-057",
+      "category": "일상생활·생활용품",
+      "roman": "ludora",
+      "pronunciation": "루도라",
+      "pos": "명사",
+      "meaning": "창문",
+      "note": "lu ‘빛’ + adora ‘문’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-058",
+      "category": "일상생활·생활용품",
+      "roman": "lumaria",
+      "pronunciation": "루마리아",
+      "pos": "명사",
+      "meaning": "침대",
+      "note": "lum ‘달빛, 잠’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-059",
+      "category": "일상생활·생활용품",
+      "roman": "tarunaria",
+      "pronunciation": "타루나리아",
+      "pos": "명사",
+      "meaning": "의자",
+      "note": "taruna ‘앉다’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-060",
+      "category": "일상생활·생활용품",
+      "roman": "domaria",
+      "pronunciation": "도마리아",
+      "pos": "명사",
+      "meaning": "탁자",
+      "note": "dom ‘덩어리, 평평함’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-061",
+      "category": "일상생활·생활용품",
+      "roman": "teniara",
+      "pronunciation": "테니아라",
+      "pos": "명사",
+      "meaning": "서랍, 옷장",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-062",
+      "category": "일상생활·생활용품",
+      "roman": "miraria",
+      "pronunciation": "미라리아",
+      "pos": "명사",
+      "meaning": "거울",
+      "note": "mir ‘시선, 비침’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-063",
+      "category": "일상생활·생활용품",
+      "roman": "sutenia",
+      "pronunciation": "수테니아",
+      "pos": "명사",
+      "meaning": "수건",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-064",
+      "category": "일상생활·생활용품",
+      "roman": "ruana",
+      "pronunciation": "루아나",
+      "pos": "명사",
+      "meaning": "비누",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-065",
+      "category": "일상생활·생활용품",
+      "roman": "chikaru",
+      "pronunciation": "치카루",
+      "pos": "명사",
+      "meaning": "칫솔",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-066",
+      "category": "일상생활·생활용품",
+      "roman": "lumikaria",
+      "pronunciation": "루미카리아",
+      "pos": "명사",
+      "meaning": "빗",
+      "note": "lumiana ‘머리카락’ + karia ‘도구’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-067",
+      "category": "일상생활·생활용품",
+      "roman": "bazenia",
+      "pronunciation": "바제니아",
+      "pos": "명사",
+      "meaning": "가방",
+      "note": "baz ‘교환, 담음’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-068",
+      "category": "일상생활·생활용품",
+      "roman": "adorina",
+      "pronunciation": "아도리나",
+      "pos": "명사",
+      "meaning": "열쇠",
+      "note": "adora ‘문’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-069",
+      "category": "일상생활·생활용품",
+      "roman": "sorena",
+      "pronunciation": "소레나",
+      "pos": "명사",
+      "meaning": "돈",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-070",
+      "category": "일상생활·생활용품",
+      "roman": "sorenia",
+      "pronunciation": "소레니아",
+      "pos": "명사",
+      "meaning": "지갑",
+      "note": "sorena ‘돈’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-071",
+      "category": "일상생활·생활용품",
+      "roman": "runiara",
+      "pronunciation": "루니아라",
+      "pos": "명사",
+      "meaning": "책",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-072",
+      "category": "일상생활·생활용품",
+      "roman": "runimina",
+      "pronunciation": "루니미나",
+      "pos": "명사",
+      "meaning": "공책",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-073",
+      "category": "일상생활·생활용품",
+      "roman": "yelunia",
+      "pronunciation": "옐루니아",
+      "pos": "명사",
+      "meaning": "필기구",
+      "note": "yelunira ‘쓰다’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-074",
+      "category": "일상생활·생활용품",
+      "roman": "runiseria",
+      "pronunciation": "루니세리아",
+      "pos": "명사",
+      "meaning": "종이",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-075",
+      "category": "일상생활·생활용품",
+      "roman": "runiserana",
+      "pronunciation": "루니세라나",
+      "pos": "명사",
+      "meaning": "편지",
+      "note": "runiseria ‘종이’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-076",
+      "category": "일상생활·생활용품",
+      "roman": "temeria",
+      "pronunciation": "테메리아",
+      "pos": "명사",
+      "meaning": "시계",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-077",
+      "category": "일상생활·생활용품",
+      "roman": "terepona",
+      "pronunciation": "테레포나",
+      "pos": "명사",
+      "meaning": "전화",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-078",
+      "category": "일상생활·생활용품",
+      "roman": "komputera",
+      "pronunciation": "콤푸테라",
+      "pos": "명사",
+      "meaning": "컴퓨터",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-079",
+      "category": "일상생활·생활용품",
+      "roman": "teniana",
+      "pronunciation": "테니아나",
+      "pos": "명사",
+      "meaning": "바지",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-080",
+      "category": "일상생활·생활용품",
+      "roman": "teniria",
+      "pronunciation": "테니리아",
+      "pos": "명사",
+      "meaning": "치마",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-081",
+      "category": "일상생활·생활용품",
+      "roman": "basotenia",
+      "pronunciation": "바소테니아",
+      "pos": "명사",
+      "meaning": "신발",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-082",
+      "category": "일상생활·생활용품",
+      "roman": "dorontenia",
+      "pronunciation": "도론테니아",
+      "pos": "명사",
+      "meaning": "모자",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-083",
+      "category": "일상생활·생활용품",
+      "roman": "solmirana",
+      "pronunciation": "솔미라나",
+      "pos": "명사",
+      "meaning": "안경",
+      "note": "solmira ‘눈’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-084",
+      "category": "일상생활·생활용품",
+      "roman": "suadora",
+      "pronunciation": "수아도라",
+      "pos": "명사",
+      "meaning": "우산",
+      "note": "sua ‘물’ + adora ‘막이’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-085",
+      "category": "일상생활·생활용품",
+      "roman": "suaria",
+      "pronunciation": "수아리아",
+      "pos": "명사",
+      "meaning": "컵",
+      "note": "sua ‘물’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-086",
+      "category": "일상생활·생활용품",
+      "roman": "meliara",
+      "pronunciation": "멜리아라",
+      "pos": "명사",
+      "meaning": "접시",
+      "note": "melia ‘음식’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-087",
+      "category": "일상생활·생활용품",
+      "roman": "suakaria",
+      "pronunciation": "수아카리아",
+      "pos": "명사",
+      "meaning": "숟가락",
+      "note": "sua ‘물’ + karia ‘도구’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-088",
+      "category": "일상생활·생활용품",
+      "roman": "karumia",
+      "pronunciation": "카루미아",
+      "pos": "명사",
+      "meaning": "젓가락",
+      "note": "kar ‘손’ + umia ‘가는 도구’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-089",
+      "category": "일상생활·생활용품",
+      "roman": "kaserana",
+      "pronunciation": "카세라나",
+      "pos": "명사",
+      "meaning": "칼",
+      "note": "kar ‘힘, 날’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-090",
+      "category": "일상생활·생활용품",
+      "roman": "suadomina",
+      "pronunciation": "수아도미나",
+      "pos": "명사",
+      "meaning": "냄비",
+      "note": "sua ‘물’ + domina ‘곡물’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-091",
+      "category": "일상생활·생활용품",
+      "roman": "suteniana",
+      "pronunciation": "수테니아나",
+      "pos": "명사",
+      "meaning": "세탁",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-092",
+      "category": "일상생활·생활용품",
+      "roman": "ruaria",
+      "pronunciation": "루아리아",
+      "pos": "명사",
+      "meaning": "청소",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-093",
+      "category": "일상생활·생활용품",
+      "roman": "moruara",
+      "pronunciation": "모루아라",
+      "pos": "명사",
+      "meaning": "쓰레기",
+      "note": "mor ‘그림자, 찌꺼기’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-094",
+      "category": "일상생활·생활용품",
+      "roman": "serimeria",
+      "pronunciation": "세리메리아",
+      "pos": "명사",
+      "meaning": "학교",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-095",
+      "category": "일상생활·생활용품",
+      "roman": "kariserana",
+      "pronunciation": "카리세라나",
+      "pos": "명사",
+      "meaning": "일, 직업",
+      "note": "karisera ‘수고하셨습니다’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-096",
+      "category": "일상생활·생활용품",
+      "roman": "nalia",
+      "pronunciation": "날리아",
+      "pos": "명사",
+      "meaning": "길",
+      "note": "nal ‘길’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-097",
+      "category": "일상생활·생활용품",
+      "roman": "arimina",
+      "pronunciation": "아리미나",
+      "pos": "명사",
+      "meaning": "방",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-098",
+      "category": "일상생활·생활용품",
+      "roman": "melarimina",
+      "pronunciation": "멜아리미나",
+      "pos": "명사",
+      "meaning": "부엌",
+      "note": "mel ‘섭취’ + arimina ‘방’",
+      "status": "승인"
+    },
+    {
+      "id": "EL3-099",
+      "category": "일상생활·생활용품",
+      "roman": "ruarimina",
+      "pronunciation": "루아리미나",
+      "pos": "명사",
+      "meaning": "화장실",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL3-100",
+      "category": "일상생활·생활용품",
+      "roman": "miarimina",
+      "pronunciation": "미아리미나",
+      "pos": "명사",
+      "meaning": "거실",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-001",
+      "category": "일상생활·생활용품",
+      "roman": "adomi",
+      "pronunciation": "아도미",
+      "pos": "명사",
+      "meaning": "현관",
+      "note": "adora ‘문’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-002",
+      "category": "일상생활·생활용품",
+      "roman": "gasedan",
+      "pronunciation": "가세단",
+      "pos": "명사",
+      "meaning": "계단",
+      "note": "ga ‘버팀’ + sedan ‘오름’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-003",
+      "category": "일상생활·생활용품",
+      "roman": "ludoran",
+      "pronunciation": "루도란",
+      "pos": "명사",
+      "meaning": "지붕",
+      "note": "lu ‘빛’ + doran ‘덮개’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-004",
+      "category": "일상생활·생활용품",
+      "roman": "garorim",
+      "pronunciation": "가로림",
+      "pos": "명사",
+      "meaning": "벽",
+      "note": "gar ‘곧음, 버팀’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-005",
+      "category": "일상생활·생활용품",
+      "roman": "basetam",
+      "pronunciation": "바세탐",
+      "pos": "명사",
+      "meaning": "바닥",
+      "note": "bas ‘발걸음’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-006",
+      "category": "일상생활·생활용품",
+      "roman": "lusetam",
+      "pronunciation": "루세탐",
+      "pos": "명사",
+      "meaning": "천장",
+      "note": "lu ‘빛’ + setam ‘위쪽 면’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-007",
+      "category": "일상생활·생활용품",
+      "roman": "senarim",
+      "pronunciation": "세나림",
+      "pos": "명사",
+      "meaning": "정원",
+      "note": "se ‘부드러움’ + narina ‘채소’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-008",
+      "category": "일상생활·생활용품",
+      "roman": "donarim",
+      "pronunciation": "도나림",
+      "pos": "명사",
+      "meaning": "마당",
+      "note": "dom ‘넓은 덩어리’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-009",
+      "category": "일상생활·생활용품",
+      "roman": "serumeran",
+      "pronunciation": "세루메란",
+      "pos": "명사",
+      "meaning": "약국",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-010",
+      "category": "일상생활·생활용품",
+      "roman": "seruaran",
+      "pronunciation": "세루아란",
+      "pos": "명사",
+      "meaning": "병원",
+      "note": "seru ‘낫게 함’ + aran ‘머무는 곳’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-011",
+      "category": "일상생활·생활용품",
+      "roman": "kariaran",
+      "pronunciation": "카리아란",
+      "pos": "명사",
+      "meaning": "사무실",
+      "note": "kariserana ‘일, 직업’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-012",
+      "category": "일상생활·생활용품",
+      "roman": "basumeran",
+      "pronunciation": "바수메란",
+      "pos": "명사",
+      "meaning": "정류장, 역",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-013",
+      "category": "일상생활·생활용품",
+      "roman": "autora",
+      "pronunciation": "아우토라",
+      "pos": "명사",
+      "meaning": "자동차",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-014",
+      "category": "일상생활·생활용품",
+      "roman": "baisikra",
+      "pronunciation": "바이시크라",
+      "pos": "명사",
+      "meaning": "자전거",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-015",
+      "category": "일상생활·생활용품",
+      "roman": "perijira",
+      "pronunciation": "페리지라",
+      "pos": "명사",
+      "meaning": "냉장고",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-016",
+      "category": "기본 동사",
+      "roman": "yurisada",
+      "pronunciation": "유리사다",
+      "pos": "동사",
+      "meaning": "좋아하다",
+      "note": "yu ‘기쁨’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-017",
+      "category": "기본 동사",
+      "roman": "beyurisada",
+      "pronunciation": "베유리사다",
+      "pos": "동사",
+      "meaning": "싫어하다",
+      "note": "be- 부정 + yurisada ‘좋아하다’",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-018",
+      "category": "기본 동사",
+      "roman": "gerumisa",
+      "pronunciation": "게루미사",
+      "pos": "동사",
+      "meaning": "기억하다",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-019",
+      "category": "기본 동사",
+      "roman": "begerumisa",
+      "pronunciation": "베게루미사",
+      "pos": "동사",
+      "meaning": "잊다",
+      "note": "be- 부정 + gerumisa ‘기억하다’",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-020",
+      "category": "기본 동사",
+      "roman": "senarusa",
+      "pronunciation": "세나루사",
+      "pos": "동사",
+      "meaning": "생각하다",
+      "note": "seru ‘마음의 결’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-021",
+      "category": "기본 동사",
+      "roman": "serineda",
+      "pronunciation": "세리네다",
+      "pos": "동사",
+      "meaning": "가르치다",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-022",
+      "category": "기본 동사",
+      "roman": "kariseda",
+      "pronunciation": "카리세다",
+      "pos": "동사",
+      "meaning": "일하다",
+      "note": "karisera ‘수고하셨습니다’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-023",
+      "category": "기본 동사",
+      "roman": "barunama",
+      "pronunciation": "바루나마",
+      "pos": "동사",
+      "meaning": "쉬다",
+      "note": "varuna ‘편안함’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-024",
+      "category": "기본 동사",
+      "roman": "yumirada",
+      "pronunciation": "유미라다",
+      "pos": "동사",
+      "meaning": "놀다",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-025",
+      "category": "기본 동사",
+      "roman": "mirunasa",
+      "pronunciation": "미루나사",
+      "pos": "동사",
+      "meaning": "웃다",
+      "note": "mir ‘만남, 시선’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-026",
+      "category": "기본 동사",
+      "roman": "varuasa",
+      "pronunciation": "바루아사",
+      "pos": "동사",
+      "meaning": "울다",
+      "note": "varua ‘슬픔’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-027",
+      "category": "기본 동사",
+      "roman": "renaruda",
+      "pronunciation": "레나루다",
+      "pos": "동사",
+      "meaning": "노래하다",
+      "note": "ren ‘말’ + ruda ‘흐름’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-028",
+      "category": "기본 동사",
+      "roman": "basuyuda",
+      "pronunciation": "바수유다",
+      "pos": "동사",
+      "meaning": "춤추다",
+      "note": "bas ‘발걸음’ + yu ‘기쁨’",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-029",
+      "category": "기본 동사",
+      "roman": "melkarida",
+      "pronunciation": "멜카리다",
+      "pos": "동사",
+      "meaning": "요리하다",
+      "note": "melkarina ‘요리’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-030",
+      "category": "기본 동사",
+      "roman": "ruarida",
+      "pronunciation": "루아리다",
+      "pos": "동사",
+      "meaning": "청소하다",
+      "note": "ruaria ‘청소’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-031",
+      "category": "기본 동사",
+      "roman": "sutenida",
+      "pronunciation": "수테니다",
+      "pos": "동사",
+      "meaning": "세탁하다",
+      "note": "suteniana ‘세탁’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-032",
+      "category": "기본 동사",
+      "roman": "aserata",
+      "pronunciation": "아세라타",
+      "pos": "동사",
+      "meaning": "시작하다",
+      "note": "a ‘열림’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-033",
+      "category": "기본 동사",
+      "roman": "geserata",
+      "pronunciation": "게세라타",
+      "pos": "동사",
+      "meaning": "끝나다",
+      "note": "ge ‘지난, 닫힘’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-034",
+      "category": "기본 동사",
+      "roman": "dovirata",
+      "pronunciation": "도비라타",
+      "pos": "동사",
+      "meaning": "도착하다",
+      "note": "dovira ‘오다’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-035",
+      "category": "기본 동사",
+      "roman": "nalirata",
+      "pronunciation": "날리라타",
+      "pos": "동사",
+      "meaning": "떠나다",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-036",
+      "category": "기본 동사",
+      "roman": "arirata",
+      "pronunciation": "아리라타",
+      "pos": "동사",
+      "meaning": "돌아오다",
+      "note": "ari ‘돌아옴’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-037",
+      "category": "기본 동사",
+      "roman": "mirada",
+      "pronunciation": "미라다",
+      "pos": "동사",
+      "meaning": "만나다",
+      "note": "mir ‘만남, 시선’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-038",
+      "category": "기본 동사",
+      "roman": "bemirada",
+      "pronunciation": "베미라다",
+      "pos": "동사",
+      "meaning": "헤어지다",
+      "note": "be- 부정 + mirada ‘만나다’",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-039",
+      "category": "기본 동사",
+      "roman": "terinasa",
+      "pronunciation": "테리나사",
+      "pos": "동사",
+      "meaning": "묻다",
+      "note": "ter ‘탐색, 의문’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-040",
+      "category": "기본 동사",
+      "roman": "renaseda",
+      "pronunciation": "레나세다",
+      "pos": "동사",
+      "meaning": "대답하다",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-041",
+      "category": "기본 동사",
+      "roman": "seranada",
+      "pronunciation": "세라나다",
+      "pos": "동사",
+      "meaning": "약속하다",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-042",
+      "category": "기본 동사",
+      "roman": "gaseruda",
+      "pronunciation": "가세루다",
+      "pos": "동사",
+      "meaning": "지키다",
+      "note": "gar ‘곧음, 버팀’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-043",
+      "category": "기본 동사",
+      "roman": "karumida",
+      "pronunciation": "카루미다",
+      "pos": "동사",
+      "meaning": "고치다",
+      "note": "kar ‘손, 만들다’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-044",
+      "category": "기본 동사",
+      "roman": "gadoruda",
+      "pronunciation": "가도루다",
+      "pos": "동사",
+      "meaning": "부수다",
+      "note": "dor ‘무게, 압박’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-045",
+      "category": "기본 동사",
+      "roman": "surusada",
+      "pronunciation": "수루사다",
+      "pos": "동사",
+      "meaning": "씻다",
+      "note": "su ‘물, 흐름’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-046",
+      "category": "기본 동사",
+      "roman": "tenisada",
+      "pronunciation": "테니사다",
+      "pos": "동사",
+      "meaning": "입다",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-047",
+      "category": "기본 동사",
+      "roman": "betenisada",
+      "pronunciation": "베테니사다",
+      "pos": "동사",
+      "meaning": "벗다",
+      "note": "be- 부정 + tenisada ‘입다’",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-048",
+      "category": "기본 동사",
+      "roman": "doriama",
+      "pronunciation": "도리아마",
+      "pos": "동사",
+      "meaning": "아프다",
+      "note": "doriana ‘통증’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-049",
+      "category": "기본 동사",
+      "roman": "serumida",
+      "pronunciation": "세루미다",
+      "pos": "동사",
+      "meaning": "낫다",
+      "note": "serumina ‘약’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-050",
+      "category": "기본 동사",
+      "roman": "searama",
+      "pronunciation": "세아라마",
+      "pos": "동사",
+      "meaning": "살다",
+      "note": "se ‘마음’ + ara ‘이어짐’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-051",
+      "category": "기본 동사",
+      "roman": "morunama",
+      "pronunciation": "모루나마",
+      "pos": "동사",
+      "meaning": "죽다",
+      "note": "mor ‘그림자’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-052",
+      "category": "기본 동사",
+      "roman": "ainata",
+      "pronunciation": "아이나타",
+      "pos": "동사",
+      "meaning": "태어나다",
+      "note": "aina ‘자녀’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-053",
+      "category": "기본 동사",
+      "roman": "haronada",
+      "pronunciation": "하로나다",
+      "pos": "동사",
+      "meaning": "결혼하다",
+      "note": "harona ‘배우자’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-054",
+      "category": "기본 동사",
+      "roman": "karusada",
+      "pronunciation": "카루사다",
+      "pos": "동사",
+      "meaning": "싸우다",
+      "note": "karua ‘분노’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-055",
+      "category": "기본 동사",
+      "roman": "sorunada",
+      "pronunciation": "소루나다",
+      "pos": "동사",
+      "meaning": "화해하다",
+      "note": "soruna ‘용서하는 마음’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-056",
+      "category": "기본 형용사",
+      "roman": "beriban",
+      "pronunciation": "베리반",
+      "pos": "형용사",
+      "meaning": "나쁜",
+      "note": "be- 부정 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-057",
+      "category": "기본 형용사",
+      "roman": "ruseban",
+      "pronunciation": "루세반",
+      "pos": "형용사",
+      "meaning": "깨끗한",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-058",
+      "category": "기본 형용사",
+      "roman": "morutam",
+      "pronunciation": "모루탐",
+      "pos": "형용사",
+      "meaning": "더러운",
+      "note": "mor ‘그림자, 찌꺼기’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-059",
+      "category": "기본 형용사",
+      "roman": "selmiban",
+      "pronunciation": "셀미반",
+      "pos": "형용사",
+      "meaning": "조용한",
+      "note": "selmina ‘평온’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-060",
+      "category": "기본 형용사",
+      "roman": "renaruban",
+      "pronunciation": "레나루반",
+      "pos": "형용사",
+      "meaning": "시끄러운",
+      "note": "ren ‘말, 소리’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-061",
+      "category": "기본 형용사",
+      "roman": "soluban",
+      "pronunciation": "솔루반",
+      "pos": "형용사",
+      "meaning": "따뜻한",
+      "note": "sol ‘해, 열’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-062",
+      "category": "기본 형용사",
+      "roman": "suviban",
+      "pronunciation": "수비반",
+      "pos": "형용사",
+      "meaning": "시원한",
+      "note": "suvi ‘차가움’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-063",
+      "category": "기본 형용사",
+      "roman": "doruban",
+      "pronunciation": "도루반",
+      "pos": "형용사",
+      "meaning": "무거운",
+      "note": "dor ‘무게, 압박’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-064",
+      "category": "기본 형용사",
+      "roman": "barutam",
+      "pronunciation": "바루탐",
+      "pos": "형용사",
+      "meaning": "가벼운",
+      "note": "var ‘가라앉음, 쉼’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-065",
+      "category": "기본 형용사",
+      "roman": "garuban",
+      "pronunciation": "가루반",
+      "pos": "형용사",
+      "meaning": "단단한",
+      "note": "gar ‘곧음, 버팀’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-066",
+      "category": "기본 형용사",
+      "roman": "baserim",
+      "pronunciation": "바세림",
+      "pos": "형용사",
+      "meaning": "부드러운",
+      "note": "bas ‘부드러운 결’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-067",
+      "category": "기본 형용사",
+      "roman": "kaseban",
+      "pronunciation": "카세반",
+      "pos": "형용사",
+      "meaning": "날카로운",
+      "note": "kar ‘날, 힘’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-068",
+      "category": "기본 형용사",
+      "roman": "domiban",
+      "pronunciation": "도미반",
+      "pos": "형용사",
+      "meaning": "둥근",
+      "note": "dom ‘덩어리’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-069",
+      "category": "기본 형용사",
+      "roman": "garotam",
+      "pronunciation": "가로탐",
+      "pos": "형용사",
+      "meaning": "네모난",
+      "note": "gar ‘곧음, 모서리’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-070",
+      "category": "기본 형용사",
+      "roman": "gerutam",
+      "pronunciation": "게루탐",
+      "pos": "형용사",
+      "meaning": "긴",
+      "note": "ger ‘먼, 지난’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-071",
+      "category": "기본 형용사",
+      "roman": "piruban",
+      "pronunciation": "피루반",
+      "pos": "형용사",
+      "meaning": "짧은",
+      "note": "pi ‘작은 씨앗’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-072",
+      "category": "기본 형용사",
+      "roman": "solgaban",
+      "pronunciation": "솔가반",
+      "pos": "형용사",
+      "meaning": "높은",
+      "note": "sol ‘해’ + ga ‘버팀’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-073",
+      "category": "기본 형용사",
+      "roman": "basolban",
+      "pronunciation": "바솔반",
+      "pos": "형용사",
+      "meaning": "낮은",
+      "note": "bas ‘발걸음, 아래’ + sol 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-074",
+      "category": "기본 형용사",
+      "roman": "araban",
+      "pronunciation": "아라반",
+      "pos": "형용사",
+      "meaning": "넓은",
+      "note": "ara ‘넓음’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-075",
+      "category": "기본 형용사",
+      "roman": "piratam",
+      "pronunciation": "피라탐",
+      "pos": "형용사",
+      "meaning": "좁은",
+      "note": "pi ‘작은 씨앗’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-076",
+      "category": "기본 형용사",
+      "roman": "gedoban",
+      "pronunciation": "게도반",
+      "pos": "형용사",
+      "meaning": "깊은",
+      "note": "ge ‘먼’ + dor ‘무게’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-077",
+      "category": "기본 형용사",
+      "roman": "badoban",
+      "pronunciation": "바도반",
+      "pos": "형용사",
+      "meaning": "얕은",
+      "note": "ba ‘아래’ + dor 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-078",
+      "category": "기본 형용사",
+      "roman": "soreban",
+      "pronunciation": "소레반",
+      "pos": "형용사",
+      "meaning": "비싼",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-079",
+      "category": "기본 형용사",
+      "roman": "pisoban",
+      "pronunciation": "피소반",
+      "pos": "형용사",
+      "meaning": "싼",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-080",
+      "category": "기본 형용사",
+      "roman": "meliaban",
+      "pronunciation": "멜리아반",
+      "pos": "형용사",
+      "meaning": "맛있는",
+      "note": "melia ‘음식’ + meliana ‘맛’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-081",
+      "category": "기본 형용사",
+      "roman": "bemeliaban",
+      "pronunciation": "베멜리아반",
+      "pos": "형용사",
+      "meaning": "맛없는",
+      "note": "be- 부정 + meliaban ‘맛있는’",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-082",
+      "category": "기본 형용사",
+      "roman": "seluaban",
+      "pronunciation": "셀루아반",
+      "pos": "형용사",
+      "meaning": "건강한",
+      "note": "seluana ‘건강’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-083",
+      "category": "기본 형용사",
+      "roman": "doriaban",
+      "pronunciation": "도리아반",
+      "pos": "형용사",
+      "meaning": "아픈",
+      "note": "doriana ‘통증’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-084",
+      "category": "기본 형용사",
+      "roman": "seyuraban",
+      "pronunciation": "세유라반",
+      "pos": "형용사",
+      "meaning": "행복한",
+      "note": "seyura ‘행복’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-085",
+      "category": "기본 형용사",
+      "roman": "varuaban",
+      "pronunciation": "바루아반",
+      "pos": "형용사",
+      "meaning": "슬픈",
+      "note": "varua ‘슬픔’에서 파생",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-086",
+      "category": "숫자·수량",
+      "roman": "trini",
+      "pronunciation": "트리니",
+      "pos": "서수",
+      "meaning": "세 번째",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-087",
+      "category": "숫자·수량",
+      "roman": "katni",
+      "pronunciation": "카트니",
+      "pos": "서수",
+      "meaning": "네 번째",
+      "note": "kat ‘4’ + -ni",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-088",
+      "category": "숫자·수량",
+      "roman": "peni",
+      "pronunciation": "페니",
+      "pos": "서수",
+      "meaning": "다섯 번째",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-089",
+      "category": "숫자·수량",
+      "roman": "sovni",
+      "pronunciation": "소브니",
+      "pos": "서수",
+      "meaning": "여섯 번째",
+      "note": "sov ‘6’ + -ni",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-090",
+      "category": "숫자·수량",
+      "roman": "setni",
+      "pronunciation": "세트니",
+      "pos": "서수",
+      "meaning": "일곱 번째",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-091",
+      "category": "숫자·수량",
+      "roman": "otni",
+      "pronunciation": "오트니",
+      "pos": "서수",
+      "meaning": "여덟 번째",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-092",
+      "category": "숫자·수량",
+      "roman": "navni",
+      "pronunciation": "나브니",
+      "pos": "서수",
+      "meaning": "아홉 번째",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-093",
+      "category": "숫자·수량",
+      "roman": "desni",
+      "pronunciation": "데스니",
+      "pos": "서수",
+      "meaning": "열 번째",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-094",
+      "category": "숫자·수량",
+      "roman": "sedomia",
+      "pronunciation": "세도미아",
+      "pos": "명사",
+      "meaning": "반",
+      "note": "se ‘나눔’ + domia ‘덩어리’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-095",
+      "category": "숫자·수량",
+      "roman": "arami",
+      "pronunciation": "아라미",
+      "pos": "명사",
+      "meaning": "모두",
+      "note": "ara ‘넓음, 모임’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-096",
+      "category": "시간·계절",
+      "roman": "solarim",
+      "pronunciation": "솔아림",
+      "pos": "명사",
+      "meaning": "오늘",
+      "note": "sol ‘해’ + arim ‘날’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-097",
+      "category": "시간·계절",
+      "roman": "nearan",
+      "pronunciation": "네아란",
+      "pos": "명사",
+      "meaning": "내일",
+      "note": "ne ‘새것, 앞으로’ + aran ‘날’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-098",
+      "category": "시간·계절",
+      "roman": "gesolan",
+      "pronunciation": "게솔란",
+      "pos": "명사",
+      "meaning": "어제",
+      "note": "ge ‘지난’ + solan ‘날’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL4-099",
+      "category": "시간·계절",
+      "roman": "temeriana",
+      "pronunciation": "테메리아나",
+      "pos": "명사",
+      "meaning": "지금",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL4-100",
+      "category": "시간·계절",
+      "roman": "geriseria",
+      "pronunciation": "게리세리아",
+      "pos": "명사",
+      "meaning": "나중에",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL5-001",
+      "category": "시간 및 계절",
+      "roman": "avelin",
+      "pronunciation": "아벨린",
+      "pos": "명사",
+      "meaning": "새벽",
+      "note": "ave ‘첫빛’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-002",
+      "category": "시간 및 계절",
+      "roman": "solivan",
+      "pronunciation": "솔리반",
+      "pos": "명사",
+      "meaning": "아침",
+      "note": "sol ‘해’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-003",
+      "category": "시간 및 계절",
+      "roman": "solimav",
+      "pronunciation": "솔리마브",
+      "pos": "명사",
+      "meaning": "오전",
+      "note": "mar ‘오름’ + sol",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-004",
+      "category": "시간 및 계절",
+      "roman": "desol",
+      "pronunciation": "데솔",
+      "pos": "명사",
+      "meaning": "정오",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL5-005",
+      "category": "시간 및 계절",
+      "roman": "vesolor",
+      "pronunciation": "베솔로르",
+      "pos": "명사",
+      "meaning": "오후",
+      "note": "ves ‘저녁’ 계열",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-006",
+      "category": "시간 및 계절",
+      "roman": "vesuv",
+      "pronunciation": "베수브",
+      "pos": "명사",
+      "meaning": "황혼",
+      "note": "ves ‘저녁’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-007",
+      "category": "시간 및 계절",
+      "roman": "lumon",
+      "pronunciation": "루몬",
+      "pos": "명사",
+      "meaning": "밤",
+      "note": "lum ‘달빛’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-008",
+      "category": "시간 및 계절",
+      "roman": "deslum",
+      "pronunciation": "데스룸",
+      "pos": "명사",
+      "meaning": "자정",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL5-009",
+      "category": "시간 및 계절",
+      "roman": "arisov",
+      "pronunciation": "아리소브",
+      "pos": "명사",
+      "meaning": "하루",
+      "note": "ari ‘돌아옴’ + sol",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-010",
+      "category": "시간 및 계절",
+      "roman": "lumarisor",
+      "pronunciation": "루마리소르",
+      "pos": "명사",
+      "meaning": "한 달",
+      "note": "lum ‘달’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-011",
+      "category": "시간 및 계절",
+      "roman": "solgariv",
+      "pronunciation": "솔가리브",
+      "pos": "명사",
+      "meaning": "한 해",
+      "note": "gar ‘순환’ + sol",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-012",
+      "category": "시간 및 계절",
+      "roman": "yunari",
+      "pronunciation": "유나리",
+      "pos": "명사",
+      "meaning": "봄",
+      "note": "yu ‘싹’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-013",
+      "category": "시간 및 계절",
+      "roman": "solgari",
+      "pronunciation": "솔가리",
+      "pos": "명사",
+      "meaning": "여름",
+      "note": "sol + gar ‘힘’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-014",
+      "category": "시간 및 계절",
+      "roman": "vesari",
+      "pronunciation": "베사리",
+      "pos": "명사",
+      "meaning": "가을",
+      "note": "ves ‘거둠’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-015",
+      "category": "시간 및 계절",
+      "roman": "suvanor",
+      "pronunciation": "수바노르",
+      "pos": "명사",
+      "meaning": "겨울",
+      "note": "suvi ‘차가움’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-016",
+      "category": "시간 및 계절",
+      "roman": "garunim",
+      "pronunciation": "가루님",
+      "pos": "명사",
+      "meaning": "계절",
+      "note": "gar ‘순환의 버팀’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-017",
+      "category": "시간 및 계절",
+      "roman": "pinul",
+      "pronunciation": "피눌",
+      "pos": "명사",
+      "meaning": "순간",
+      "note": "pi ‘작음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-018",
+      "category": "시간 및 계절",
+      "roman": "gerolim",
+      "pronunciation": "게롤림",
+      "pos": "명사",
+      "meaning": "영원",
+      "note": "ger ‘먼’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-019",
+      "category": "시간 및 계절",
+      "roman": "geranom",
+      "pronunciation": "게라놈",
+      "pos": "명사",
+      "meaning": "과거",
+      "note": "ger ‘지난’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-020",
+      "category": "시간 및 계절",
+      "roman": "tavinev",
+      "pronunciation": "타비네브",
+      "pos": "명사",
+      "meaning": "미래",
+      "note": "tavi ‘앞길’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-021",
+      "category": "장소 및 방향",
+      "roman": "solkar",
+      "pronunciation": "솔카르",
+      "pos": "명사",
+      "meaning": "동쪽",
+      "note": "sol ‘해’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-022",
+      "category": "장소 및 방향",
+      "roman": "vesmir",
+      "pronunciation": "베스미르",
+      "pos": "명사",
+      "meaning": "서쪽",
+      "note": "ves ‘저녁’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-023",
+      "category": "장소 및 방향",
+      "roman": "garulov",
+      "pronunciation": "가룰로브",
+      "pos": "명사",
+      "meaning": "남쪽",
+      "note": "gar ‘따뜻한 버팀’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-024",
+      "category": "장소 및 방향",
+      "roman": "suvorn",
+      "pronunciation": "수보른",
+      "pos": "명사",
+      "meaning": "북쪽",
+      "note": "suvi ‘차가움’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-025",
+      "category": "장소 및 방향",
+      "roman": "lugan",
+      "pronunciation": "루간",
+      "pos": "명사",
+      "meaning": "위",
+      "note": "lu ‘빛’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-026",
+      "category": "장소 및 방향",
+      "roman": "basum",
+      "pronunciation": "바숨",
+      "pos": "명사",
+      "meaning": "아래",
+      "note": "bas ‘발걸음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-027",
+      "category": "장소 및 방향",
+      "roman": "miravon",
+      "pronunciation": "미라본",
+      "pos": "명사",
+      "meaning": "앞",
+      "note": "mir ‘시선’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-028",
+      "category": "장소 및 방향",
+      "roman": "geruvon",
+      "pronunciation": "게루본",
+      "pos": "명사",
+      "meaning": "뒤",
+      "note": "ger ‘지난, 먼’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-029",
+      "category": "장소 및 방향",
+      "roman": "hasuvel",
+      "pronunciation": "하수벨",
+      "pos": "명사",
+      "meaning": "왼쪽",
+      "note": "has ‘손길’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-030",
+      "category": "장소 및 방향",
+      "roman": "karuvor",
+      "pronunciation": "카루볼",
+      "pos": "명사",
+      "meaning": "오른쪽",
+      "note": "kar ‘손’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-031",
+      "category": "장소 및 방향",
+      "roman": "domun",
+      "pronunciation": "도문",
+      "pos": "명사",
+      "meaning": "안",
+      "note": "dom ‘품음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-032",
+      "category": "장소 및 방향",
+      "roman": "velum",
+      "pronunciation": "벨룸",
+      "pos": "명사",
+      "meaning": "밖",
+      "note": "vel ‘나감’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-033",
+      "category": "장소 및 방향",
+      "roman": "selumov",
+      "pronunciation": "셀루모브",
+      "pos": "명사",
+      "meaning": "가운데",
+      "note": "sel ‘중심’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-034",
+      "category": "장소 및 방향",
+      "roman": "gamuvel",
+      "pronunciation": "가무벨",
+      "pos": "명사",
+      "meaning": "옆",
+      "note": "ga ‘곁’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-035",
+      "category": "장소 및 방향",
+      "roman": "naruvel",
+      "pronunciation": "나루벨",
+      "pos": "명사",
+      "meaning": "가까이",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL5-036",
+      "category": "장소 및 방향",
+      "roman": "karivon",
+      "pronunciation": "카리본",
+      "pos": "명사",
+      "meaning": "도시",
+      "note": "kar ‘모임’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-037",
+      "category": "장소 및 방향",
+      "roman": "arisem",
+      "pronunciation": "아리셈",
+      "pos": "명사",
+      "meaning": "마을",
+      "note": "ari ‘모임’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-038",
+      "category": "장소 및 방향",
+      "roman": "garisel",
+      "pronunciation": "가리셀",
+      "pos": "명사",
+      "meaning": "나라",
+      "note": "gar ‘버팀’ + sel",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-039",
+      "category": "장소 및 방향",
+      "roman": "seragar",
+      "pronunciation": "세라가르",
+      "pos": "명사",
+      "meaning": "왕국",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL5-040",
+      "category": "장소 및 방향",
+      "roman": "velagor",
+      "pronunciation": "벨라골",
+      "pos": "명사",
+      "meaning": "성, 궁전",
+      "note": "vel ‘높음’ + gar",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-041",
+      "category": "장소 및 방향",
+      "roman": "desagor",
+      "pronunciation": "데사골",
+      "pos": "명사",
+      "meaning": "수도",
+      "note": null,
+      "status": "승인"
+    },
+    {
+      "id": "EL5-042",
+      "category": "장소 및 방향",
+      "roman": "nalivon",
+      "pronunciation": "날리본",
+      "pos": "명사",
+      "meaning": "항구",
+      "note": "nal ‘길’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-043",
+      "category": "장소 및 방향",
+      "roman": "garivor",
+      "pronunciation": "가리볼",
+      "pos": "명사",
+      "meaning": "국경",
+      "note": "gar ‘경계’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-044",
+      "category": "장소 및 방향",
+      "roman": "basivor",
+      "pronunciation": "바시볼",
+      "pos": "명사",
+      "meaning": "다리(교량)",
+      "note": "bas ‘발걸음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-045",
+      "category": "장소 및 방향",
+      "roman": "bazemir",
+      "pronunciation": "바제미르",
+      "pos": "명사",
+      "meaning": "시장 거리",
+      "note": "baz ‘교환’ + mir",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-046",
+      "category": "자연 및 동식물",
+      "roman": "tavon",
+      "pronunciation": "타본",
+      "pos": "명사",
+      "meaning": "하늘",
+      "note": "tav ‘높은 길’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-047",
+      "category": "자연 및 동식물",
+      "roman": "bolumir",
+      "pronunciation": "볼루미르",
+      "pos": "명사",
+      "meaning": "구름",
+      "note": "bol ‘부드러운 덩어리’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-048",
+      "category": "자연 및 동식물",
+      "roman": "suvan",
+      "pronunciation": "수반",
+      "pos": "명사",
+      "meaning": "비",
+      "note": "su ‘물’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-049",
+      "category": "자연 및 동식물",
+      "roman": "suvil",
+      "pronunciation": "수빌",
+      "pos": "명사",
+      "meaning": "눈(날씨)",
+      "note": "suvi ‘차가움’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-050",
+      "category": "자연 및 동식물",
+      "roman": "velumor",
+      "pronunciation": "벨루모르",
+      "pos": "명사",
+      "meaning": "바람",
+      "note": "vel ‘속도’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-051",
+      "category": "자연 및 동식물",
+      "roman": "karisom",
+      "pronunciation": "카리솜",
+      "pos": "명사",
+      "meaning": "번개",
+      "note": "kar ‘힘’ + sol ‘빛’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-052",
+      "category": "자연 및 동식물",
+      "roman": "dorumov",
+      "pronunciation": "도루모브",
+      "pos": "명사",
+      "meaning": "천둥",
+      "note": "dor ‘무게’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-053",
+      "category": "자연 및 동식물",
+      "roman": "seliram",
+      "pronunciation": "셀리람",
+      "pos": "명사",
+      "meaning": "무지개",
+      "note": "sel ‘빛’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-054",
+      "category": "자연 및 동식물",
+      "roman": "solnur",
+      "pronunciation": "솔누르",
+      "pos": "명사",
+      "meaning": "태양",
+      "note": "sol ‘해’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-055",
+      "category": "자연 및 동식물",
+      "roman": "lumnur",
+      "pronunciation": "룸누르",
+      "pos": "명사",
+      "meaning": "달",
+      "note": "lum ‘달빛’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-056",
+      "category": "자연 및 동식물",
+      "roman": "tavinur",
+      "pronunciation": "타비누르",
+      "pos": "명사",
+      "meaning": "별",
+      "note": "tav ‘하늘’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-057",
+      "category": "자연 및 동식물",
+      "roman": "domaron",
+      "pronunciation": "도마론",
+      "pos": "명사",
+      "meaning": "땅",
+      "note": "dom ‘덩어리’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-058",
+      "category": "자연 및 동식물",
+      "roman": "garomov",
+      "pronunciation": "가로모브",
+      "pos": "명사",
+      "meaning": "산",
+      "note": "gar ‘버팀’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-059",
+      "category": "자연 및 동식물",
+      "roman": "surava",
+      "pronunciation": "수라바",
+      "pos": "명사",
+      "meaning": "강",
+      "note": "su ‘흐름’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-060",
+      "category": "자연 및 동식물",
+      "roman": "barava",
+      "pronunciation": "바라바",
+      "pos": "명사",
+      "meaning": "바다",
+      "note": "bar ‘바다’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-061",
+      "category": "자연 및 동식물",
+      "roman": "seluvar",
+      "pronunciation": "셀루바르",
+      "pos": "명사",
+      "meaning": "호수",
+      "note": "sel ‘중심’ + su",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-062",
+      "category": "자연 및 동식물",
+      "roman": "domivar",
+      "pronunciation": "도미바르",
+      "pos": "명사",
+      "meaning": "섬",
+      "note": "dom ‘덩어리’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-063",
+      "category": "자연 및 동식물",
+      "roman": "lumivon",
+      "pronunciation": "루미본",
+      "pos": "명사",
+      "meaning": "숲",
+      "note": "lum ‘그늘’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-064",
+      "category": "자연 및 동식물",
+      "roman": "garilon",
+      "pronunciation": "가릴론",
+      "pos": "명사",
+      "meaning": "나무",
+      "note": "gar ‘버팀’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-065",
+      "category": "자연 및 동식물",
+      "roman": "selin",
+      "pronunciation": "셀린",
+      "pos": "명사",
+      "meaning": "꽃",
+      "note": "sel ‘빛’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-066",
+      "category": "자연 및 동식물",
+      "roman": "yunim",
+      "pronunciation": "유님",
+      "pos": "명사",
+      "meaning": "풀",
+      "note": "yu ‘싹’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-067",
+      "category": "자연 및 동식물",
+      "roman": "velis",
+      "pronunciation": "벨리스",
+      "pos": "명사",
+      "meaning": "잎",
+      "note": "vel ‘흔들림’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-068",
+      "category": "자연 및 동식물",
+      "roman": "morumov",
+      "pronunciation": "모루모브",
+      "pos": "명사",
+      "meaning": "뿌리",
+      "note": "mor ‘뿌리’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-069",
+      "category": "자연 및 동식물",
+      "roman": "pinisor",
+      "pronunciation": "피니소르",
+      "pos": "명사",
+      "meaning": "씨앗",
+      "note": "pi ‘작음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-070",
+      "category": "자연 및 동식물",
+      "roman": "dorimor",
+      "pronunciation": "도리모르",
+      "pos": "명사",
+      "meaning": "돌",
+      "note": "dor ‘무게’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-071",
+      "category": "자연 및 동식물",
+      "roman": "pinim",
+      "pronunciation": "피님",
+      "pos": "명사",
+      "meaning": "모래",
+      "note": "pi ‘작음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-072",
+      "category": "자연 및 동식물",
+      "roman": "solumor",
+      "pronunciation": "솔루모르",
+      "pos": "명사",
+      "meaning": "불",
+      "note": "sol ‘열’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-073",
+      "category": "자연 및 동식물",
+      "roman": "morumir",
+      "pronunciation": "모루미르",
+      "pos": "명사",
+      "meaning": "연기",
+      "note": "mor ‘그림자’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-074",
+      "category": "자연 및 동식물",
+      "roman": "suvimor",
+      "pronunciation": "수비모르",
+      "pos": "명사",
+      "meaning": "얼음",
+      "note": "suvi ‘차가움’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-075",
+      "category": "자연 및 동식물",
+      "roman": "velimor",
+      "pronunciation": "벨리모르",
+      "pos": "명사",
+      "meaning": "새",
+      "note": "vel ‘날음’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-076",
+      "category": "자연 및 동식물",
+      "roman": "sumivar",
+      "pronunciation": "수미바르",
+      "pos": "명사",
+      "meaning": "물고기",
+      "note": "su ‘물’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-077",
+      "category": "자연 및 동식물",
+      "roman": "garumor",
+      "pronunciation": "가루모르",
+      "pos": "명사",
+      "meaning": "말",
+      "note": "gar ‘힘’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-078",
+      "category": "자연 및 동식물",
+      "roman": "hasima",
+      "pronunciation": "하시마",
+      "pos": "명사",
+      "meaning": "개",
+      "note": "has ‘손길’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-079",
+      "category": "자연 및 동식물",
+      "roman": "lumimor",
+      "pronunciation": "루미모르",
+      "pos": "명사",
+      "meaning": "고양이",
+      "note": "lum ‘달빛’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-080",
+      "category": "자연 및 동식물",
+      "roman": "selima",
+      "pronunciation": "셀리마",
+      "pos": "명사",
+      "meaning": "나비",
+      "note": "sel ‘빛’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-081",
+      "category": "마법 및 종교",
+      "roman": "manalu",
+      "pronunciation": "마날루",
+      "pos": "명사",
+      "meaning": "마나",
+      "note": "mana ‘흐르는 힘’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-082",
+      "category": "마법 및 종교",
+      "roman": "karusel",
+      "pronunciation": "카루셀",
+      "pos": "명사",
+      "meaning": "마법",
+      "note": "kar ‘힘’ + sel ‘빛’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-083",
+      "category": "마법 및 종교",
+      "roman": "renusel",
+      "pronunciation": "레누셀",
+      "pos": "명사",
+      "meaning": "주문",
+      "note": "ren ‘말’ + sel",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-084",
+      "category": "마법 및 종교",
+      "roman": "tavisel",
+      "pronunciation": "타비셀",
+      "pos": "명사",
+      "meaning": "정령",
+      "note": "tav ‘하늘’ + sel",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-085",
+      "category": "마법 및 종교",
+      "roman": "garilum",
+      "pronunciation": "가릴룸",
+      "pos": "명사",
+      "meaning": "세계수",
+      "note": "gar ‘버팀’ + lum",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-086",
+      "category": "마법 및 종교",
+      "roman": "aveligar",
+      "pronunciation": "아벨리가르",
+      "pos": "명사",
+      "meaning": "신",
+      "note": "ave ‘첫빛’ + gar",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-087",
+      "category": "마법 및 종교",
+      "roman": "seligar",
+      "pronunciation": "셀리가르",
+      "pos": "명사",
+      "meaning": "여신",
+      "note": "sel ‘빛’ + gar",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-088",
+      "category": "마법 및 종교",
+      "roman": "renuselun",
+      "pronunciation": "레누셀룬",
+      "pos": "명사",
+      "meaning": "기도",
+      "note": "ren ‘말’ + sel",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-089",
+      "category": "마법 및 종교",
+      "roman": "danusel",
+      "pronunciation": "다누셀",
+      "pos": "명사",
+      "meaning": "축복",
+      "note": "dan ‘건넴’ + sel",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-090",
+      "category": "마법 및 종교",
+      "roman": "morusel",
+      "pronunciation": "모루셀",
+      "pos": "명사",
+      "meaning": "저주",
+      "note": "mor ‘그림자’ + sel",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-091",
+      "category": "마법 및 종교",
+      "roman": "lumiarin",
+      "pronunciation": "루미아린",
+      "pos": "명사",
+      "meaning": "영혼",
+      "note": "lum ‘꿈’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-092",
+      "category": "마법 및 종교",
+      "roman": "avelidor",
+      "pronunciation": "아벨리도르",
+      "pos": "명사",
+      "meaning": "차원문",
+      "note": "ave + dor ‘경계’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-093",
+      "category": "마법 및 종교",
+      "roman": "dorugar",
+      "pronunciation": "도루가르",
+      "pos": "명사",
+      "meaning": "결계",
+      "note": "dor ‘경계’ + gar",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-094",
+      "category": "마법 및 종교",
+      "roman": "seruvelor",
+      "pronunciation": "세루벨로르",
+      "pos": "명사",
+      "meaning": "치유 마법",
+      "note": "seru ‘낫게 함’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-095",
+      "category": "마법 및 종교",
+      "roman": "garudon",
+      "pronunciation": "가루돈",
+      "pos": "명사",
+      "meaning": "보호 마법",
+      "note": "gar ‘버팀’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-096",
+      "category": "마법 및 종교",
+      "roman": "karuson",
+      "pronunciation": "카루손",
+      "pos": "명사",
+      "meaning": "공격 마법",
+      "note": "kar ‘힘’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-097",
+      "category": "마법 및 종교",
+      "roman": "neruren",
+      "pronunciation": "네루렌",
+      "pos": "명사",
+      "meaning": "예언",
+      "note": "ne ‘미래’ + ren ‘말’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-098",
+      "category": "마법 및 종교",
+      "roman": "taviren",
+      "pronunciation": "타비렌",
+      "pos": "명사",
+      "meaning": "운명",
+      "note": "tavi ‘앞길’ + ren",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-099",
+      "category": "마법 및 종교",
+      "roman": "seluarim",
+      "pronunciation": "셀루아림",
+      "pos": "명사",
+      "meaning": "성소",
+      "note": "sel + arim ‘자리’",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-100",
+      "category": "마법 및 종교",
+      "roman": "serugon",
+      "pronunciation": "세루곤",
+      "pos": "명사",
+      "meaning": "사제",
+      "note": "seru + gar 계열",
+      "status": "승인"
+    },
+    {
+      "id": "BASE-01",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "아이라",
+      "pos": null,
+      "meaning": "인간",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-02",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "아모라",
+      "pos": null,
+      "meaning": "어머니",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-03",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "아미르",
+      "pos": null,
+      "meaning": "아버지",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-04",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "마치니",
+      "pos": null,
+      "meaning": "당신",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-05",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "세라",
+      "pos": null,
+      "meaning": "진심, 존중",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-06",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "마치니 세라",
+      "pos": null,
+      "meaning": "안녕하세요",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-07",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "세라니아",
+      "pos": null,
+      "meaning": "감사합니다",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-08",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "베루아",
+      "pos": null,
+      "meaning": "이해하지 못하겠다",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-09",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "에나",
+      "pos": null,
+      "meaning": "긍정, 응, 네",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-10",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "루메아",
+      "pos": null,
+      "meaning": "배고프다",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-11",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "나리엔",
+      "pos": null,
+      "meaning": "여기",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-12",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "에리엔",
+      "pos": null,
+      "meaning": "저기",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-13",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "게리엔",
+      "pos": null,
+      "meaning": "먼 곳",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-14",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "테리엔",
+      "pos": null,
+      "meaning": "어디",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-15",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "엘리",
+      "pos": null,
+      "meaning": "지혜",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-16",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "엘라리온",
+      "pos": null,
+      "meaning": "진심",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-17",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "아리온",
+      "pos": null,
+      "meaning": "다녀왔어",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "BASE-18",
+      "category": "기존 확정",
+      "roman": null,
+      "pronunciation": "멜리",
+      "pos": null,
+      "meaning": "먹어, 먹어 봐",
+      "note": null,
+      "status": "확정"
+    }
+  ]
+}
