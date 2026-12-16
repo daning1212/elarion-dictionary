@@ -4540,6 +4540,56 @@
       "meaning": "먹어, 먹어 봐",
       "note": null,
       "status": "확정"
+    },
+    {
+      "id": "EL6-001",
+      "category": "색채·형태",
+      "roman": "Noxira",
+      "pronunciation": "녹시라",
+      "pos": "명사",
+      "meaning": "검은색",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "EL6-002",
+      "category": "색채·형태",
+      "roman": "Selvira",
+      "pronunciation": "셀비라",
+      "pos": "명사",
+      "meaning": "흰색",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "EL6-003",
+      "category": "색채·형태",
+      "roman": "Domir",
+      "pronunciation": "도미르",
+      "pos": "명사",
+      "meaning": "원, 고리",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "EL6-004",
+      "category": "고유명사",
+      "roman": "Noxira Domir",
+      "pronunciation": "녹시라 도미르",
+      "pos": "고유명사",
+      "meaning": "블랙 서클",
+      "note": null,
+      "status": "확정"
+    },
+    {
+      "id": "EL6-005",
+      "category": "고유명사",
+      "roman": "Selvira Domir",
+      "pronunciation": "셀비라 도미르",
+      "pos": "고유명사",
+      "meaning": "화이트 서클",
+      "note": null,
+      "status": "확정"
     }
   ]
 }
