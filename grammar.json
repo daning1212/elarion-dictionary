@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "EL1-017",
+      "title": "부정 · be-",
+      "text": "be- 부정 + turena ‘알겠습니다’",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-022",
+      "title": "복수 · -ra",
+      "text": "복수 -ra의 변형",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL1-099",
+      "title": "서수 · -ni",
+      "text": "ta ‘1’ + 서수 접미사 -ni",
+      "status": "수정 승인"
+    },
+    {
+      "id": "EL2-008",
+      "title": "과거 표지 · ge",
+      "text": "과거 표지 ge의 결합",
+      "status": "승인"
+    },
+    {
+      "id": "EL5-097",
+      "title": "미래 관련 어근 · ne",
+      "text": "ne ‘미래’ + ren ‘말’",
+      "status": "승인"
+    }
+  ]
+}
