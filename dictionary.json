@@ -4610,6 +4610,16 @@
       "meaning": "어긋나다, 부합하지 않다",
       "note": "법률이나 명시적 규칙을 위반한다는 의미와 구분. EP03 대표 승인.",
       "status": "확정"
+    },
+    {
+      "id": "EL6-008",
+      "category": "기본 형용사",
+      "roman": "ayuraban",
+      "pronunciation": "아유라반",
+      "pos": "형용사",
+      "meaning": "신기한, 놀라운",
+      "note": "ayura ‘놀람’ + 형용사형 -ban. EP03 대표 승인. 예문: Ayuraban Basotenia! (아유라반 바소테니아! / 신기한 신발이네!)",
+      "status": "확정"
     }
   ]
 }
