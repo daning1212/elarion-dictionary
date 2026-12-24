@@ -4590,6 +4590,26 @@
       "meaning": "화이트 서클",
       "note": null,
       "status": "확정"
+    },
+    {
+      "id": "EL6-006",
+      "category": "가족·인간관계",
+      "roman": "seradon",
+      "pronunciation": "세라돈",
+      "pos": "명사",
+      "meaning": "예법, 관습적 규범",
+      "note": "세라 ‘진심, 존중’ 계열. EP03 대표 승인.",
+      "status": "확정"
+    },
+    {
+      "id": "EL6-007",
+      "category": "기본 동사",
+      "roman": "velkada",
+      "pronunciation": "벨카다",
+      "pos": "동사",
+      "meaning": "어긋나다, 부합하지 않다",
+      "note": "법률이나 명시적 규칙을 위반한다는 의미와 구분. EP03 대표 승인.",
+      "status": "확정"
     }
   ]
 }
